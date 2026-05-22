@@ -1,0 +1,6 @@
+{
+  "name": "Customer Segmentation Tool",
+  "description": "Segment customers based on behavior and demographics with interactive clustering and Gemini insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
